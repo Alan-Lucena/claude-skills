@@ -1,0 +1,13 @@
+{
+  "name": "remediar",
+  "version": "1.0.0",
+  "description": "Conduce la remediacion segura de hallazgos de una auditoria de seguridad o pentest: triage por severidad e irreversibilidad, plan antes de tocar auth o borrar infra, verificacion re-ejecutando el exploit, chequeo de regresion, tests de guardrail y auto-chequeos contra fixes decorativos.",
+  "author": {
+    "name": "Alan Lucena",
+    "url": "https://github.com/Alan-Lucena"
+  },
+  "homepage": "https://github.com/Alan-Lucena/claude-skills",
+  "repository": "https://github.com/Alan-Lucena/claude-skills",
+  "keywords": ["seguridad", "security", "pentest", "auditoria", "remediacion", "vulnerabilidades"],
+  "license": "MIT"
+}

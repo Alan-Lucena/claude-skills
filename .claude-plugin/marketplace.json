@@ -1,0 +1,18 @@
+{
+  "name": "alan-skills",
+  "owner": {
+    "name": "Alan Lucena",
+    "url": "https://github.com/Alan-Lucena/claude-skills"
+  },
+  "metadata": {
+    "description": "Skills de Claude Code de Alan Lucena.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "remediar",
+      "source": "./remediar",
+      "description": "Remediacion segura de hallazgos de auditoria/pentest: triage por severidad, plan antes de tocar auth o borrar infra, verifica re-ejecutando el exploit, chequea regresiones y auto-audita fixes decorativos."
+    }
+  ]
+}
